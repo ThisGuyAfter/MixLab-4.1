@@ -1,1 +1,41 @@
-# MixLab-4.1
+# MixLab V4.0 — The Mixing Encyclopedia
+
+Mobile-first Progressive Web App for audio engineering, music production, mixing and mastering reference.
+
+## V4.0 foundation
+- Preserves the V3.2 instrument-chain library, 41 sound-target recipes, genre profiles, plugin arsenal and third-party stage recommendations, chain builder, routing studio, troubleshooting, favorites and local notes.
+- Adds a searchable encyclopedia with 28 initial articles across fundamentals and processing, including plain-language and advanced technical explanations, practical use, limitations and related topics.
+- Adds three structured learning paths: Mixing Foundations, Dynamics & Tonal Control, and Advanced Audio Engineering.
+- Adds interactive educational models for static compression ratio/threshold behavior and frequency-band exploration. These are teaching simulations, not real-time audio processors.
+- Adds article favorites, copyable study notes, cross-links and local learning-path navigation.
+- Keeps the existing PWA/offline architecture and increments the service-worker cache to `mixlab-v4-0-studio`.
+
+## Content roadmap
+V4.0 establishes the architecture and first content set. Planned expansion includes deeper instrument pages, a larger source-verified plugin directory, genre-specific engineering articles, mastering and delivery standards, troubleshooting, and additional interactive labs. The initial plugin list is inherited from V3 and is not an exhaustive catalogue. Pricing, availability, compatibility and product specifications should be checked against developers.
+
+## Editorial policy
+- Settings are starting points, never universal presets.
+- Technical principles are separated from subjective taste.
+- Plugin claims and current pricing/compatibility require source verification.
+- The project does not mirror unauthorized installers or provide license bypasses.
+- Learning simulations are explicitly labeled as simplified models.
+
+## Deploy
+Upload the contents of this folder to a GitHub repository, enable GitHub Pages from `main` / root, then open the HTTPS URL in Safari and choose Share → Add to Home Screen. HTTPS is required for service-worker caching.
+
+## Local data and compatibility
+Favorites, notes and custom chains remain stored in browser local storage on the current device. The V4 additions use namespaced `mixlab-v4-*` keys and do not overwrite V3 saved data. Clearing browser website data can remove locally stored preferences.
+
+## Validation
+The JavaScript syntax is checked with Node.js. A full cross-browser visual and interaction test is still required before treating this build as production-certified.
+
+
+## V4.1 workspace redesign
+- Reworked the visual system into a calmer blue-violet neon interface with more readable typography and spacing.
+- Replaced the crowded ten-item navigation with six primary destinations and a compact More tools drawer.
+- Added a dedicated vocal-chain library: lead, doubles, harmonies, backing vocals, ad-libs, whisper/texture, rap lead and vocal bus.
+- Expanded genre playbooks with common tempo tendencies, instruments/sounds, rhythmic character, vocal approach and mix priorities. Tempo ranges are guidance, not hard boundaries.
+- Preserved the existing chains, sound recipes, builder, plugin catalogue, routing, troubleshooting, encyclopedia and learning paths.
+- Vocal chain stages can be loaded into the existing chain builder.
+
+This remains a static PWA. Existing locally saved notes, favorites and custom chains are retained where their original storage keys are unchanged.
